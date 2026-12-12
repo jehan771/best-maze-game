@@ -1,0 +1,31 @@
+/* Lanterndeep page shell: one centred canvas, deep-ink background, no scroll. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0a0e1a;
+  min-height: 100vh;
+}
+#stage {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+}
+#game-canvas {
+  width: min(1280px, 100%);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.65), 0 0 0 1px #26335c;
+  background: #10172e;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+#fallback {
+  display: none;
+  color: #cdd8ff;
+  font-family: Georgia, serif;
+}
+</style>
